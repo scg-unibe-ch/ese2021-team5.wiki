@@ -2,4 +2,4 @@
 
 To register a user do a `httpClient.post(localhost/user/register,<body according to backend readme>)`
 
-If the username does not yet exist the User is created and will be returned as a response. else there will be an errormessage.
+If the username does not yet exist the user is created and will be returned as a response. else there will be an errormessage.
