@@ -145,3 +145,22 @@ so when we later `GET` from `order/` OR `order/:id`, we get for instance:
 
 `}`
 
+-------
+
+### Little remark
+
+Note however that at the time of writing the exact same orde is creatd if an unknown product is added. So assuming product with id 33 doesn't exist.
+
+
+`{`
+
+    `"purchase":  [ 1 , 2, 33],`
+
+    `"userId": 1`
+
+`}`
+
+
+will **not** throw an error. it will create an order identical to the one above.
+
+sadly i just couldn't implement that feature.
